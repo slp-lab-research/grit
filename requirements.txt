@@ -1,0 +1,7 @@
+torch
+transformers
+peft
+accelerate
+sentence-transformers
+numpy
+tqdm

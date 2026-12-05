@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.cache/
+outputs/
+exp/
+*.pt
+*.safetensors
+
+# Keep directory placeholders, ignore local datasets and descriptions
+data/*
+!data/.gitkeep
+descriptions/*
+!descriptions/.gitkeep
